@@ -125,7 +125,7 @@ auction-platform-mern/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/auction-platform.git
+git clone https://github.com/ajinkya029/auction-platform-mern.git
 cd auction-platform-mern
 ```
 
